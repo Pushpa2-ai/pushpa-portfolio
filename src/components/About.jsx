@@ -75,7 +75,7 @@ const About = () => {
             <div className="flex items-start gap-4">
               <FaCheckCircle className="text-green-400 mt-1" size={22} />
               <p className="text-gray-300 text-[17px]">
-                Solved 220+ DSA problems on LeetCode and GeeksforGeeks using Java.
+                Solved 230+ DSA problems on LeetCode and GeeksforGeeks using Java.
               </p>
             </div>
 

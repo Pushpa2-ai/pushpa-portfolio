@@ -84,7 +84,7 @@ const Contact = () => {
             </h3>
 
             <p className="text-gray-400 text-lg">
-              Bhopal, Madhya Pradesh India
+              Ramgarh, Jharkhand India
             </p>
 
           </div>
