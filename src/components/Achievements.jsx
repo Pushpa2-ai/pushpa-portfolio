@@ -10,6 +10,13 @@ const achievements = [
   },
 
   {
+    title: " Networking Essentials",
+    year: "2025",
+    description:
+      "Completed Cisco Networking Essentials certification, covering networking fundamentals, network devices, IP addressing, basic network configuration, connectivity, and troubleshooting concepts.",
+  },
+
+  {
     title: "Database Management System",
     year: "2024",
     description:
